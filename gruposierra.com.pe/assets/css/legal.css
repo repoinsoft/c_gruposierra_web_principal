@@ -1,0 +1,170 @@
+/* =========================================================
+   Páginas Legales (Privacidad y Términos) — Grupo Sierra
+   ========================================================= */
+
+.gs-legal-page {
+  background: linear-gradient(180deg, #F8F7F5 0%, #FFFFFF 38%);
+  padding: clamp(28px, 4vw, 56px) 16px clamp(44px, 6vw, 72px);
+  color: #1F1B18;
+}
+
+.gs-legal-wrap {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.gs-legal-hero {
+  background: linear-gradient(135deg, #1E1818 0%, #312524 65%, #462321 100%);
+  color: #F4EDE6;
+  border-radius: 20px;
+  padding: clamp(24px, 4vw, 40px);
+  box-shadow: 0 14px 32px rgba(26, 18, 18, 0.14);
+  border: 1px solid rgba(227, 179, 65, 0.25);
+  margin-bottom: 24px;
+}
+
+.gs-legal-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(227, 179, 65, 0.16);
+  color: #E3B341;
+  border: 1px solid rgba(227, 179, 65, 0.4);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.gs-legal-hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+
+.gs-legal-meta {
+  margin: 0;
+  font-size: 0.92rem;
+  color: rgba(244, 237, 230, 0.84);
+  line-height: 1.5;
+}
+
+.gs-legal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.gs-legal-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #F4EDE6;
+  background: rgba(255, 255, 255, 0.06);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.gs-legal-tab:hover {
+  border-color: #E3B341;
+  color: #E3B341;
+}
+
+.gs-legal-tab.is-current {
+  background: #E3B341;
+  color: #1A1212;
+  border-color: #E3B341;
+}
+
+.gs-legal-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE5DF;
+  border-radius: 18px;
+  padding: clamp(22px, 3.5vw, 38px);
+  box-shadow: 0 8px 24px rgba(26, 18, 18, 0.05);
+}
+
+.gs-legal-section + .gs-legal-section {
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid #F0ECE6;
+}
+
+.gs-legal-section h2 {
+  margin: 0 0 10px;
+  font-size: clamp(1.08rem, 2vw, 1.24rem);
+  font-weight: 700;
+  color: #1A1212;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gs-legal-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #FFF4EC;
+  color: #CC0000;
+  font-size: 0.85rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.gs-legal-section p {
+  margin: 0 0 12px;
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: #3D3631;
+}
+
+.gs-legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.gs-legal-list {
+  margin: 8px 0 12px;
+  padding-left: 20px;
+  color: #3D3631;
+}
+
+.gs-legal-list li {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.gs-legal-contact-box {
+  margin-top: 14px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #FAF8F5;
+  border-left: 4px solid #E3B341;
+  font-size: 0.93rem;
+  line-height: 1.65;
+  color: #2B2420;
+}
+
+.gs-legal-contact-box a {
+  color: #B71C1C;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gs-legal-contact-box a:hover {
+  text-decoration: underline;
+}

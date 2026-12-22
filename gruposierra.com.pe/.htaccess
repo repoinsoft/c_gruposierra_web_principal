@@ -26,6 +26,10 @@ Options -Indexes
     RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^.]+)\.html\ HTTP/ [NC]
     RewriteRule ^ /%1 [R=301,L]
 
+    # Quitar barra final en rutas que no son directorios reales (ej. /privacidad/ -> /privacidad)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)/$ /$1 [R=301,L]
+
     # Resolver internamente URLs sin extensión al archivo .html real
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteCond %{REQUEST_FILENAME}\.html -f

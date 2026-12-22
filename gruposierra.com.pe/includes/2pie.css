@@ -272,6 +272,22 @@
   border-color: var(--gold, #E3B341);
 }
 
+.gs-footer__legal{
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 14px;
+  font-size: .86rem;
+  color: var(--foot-dim, rgba(244,237,230,0.78));
+}
+
+.gs-footer__legal a{
+  color: var(--foot-dim, rgba(244,237,230,0.78));
+  border-bottom-color: rgba(255,255,255,.18);
+}
+
 
 
 /* ================= HOVER REDES ================= */
