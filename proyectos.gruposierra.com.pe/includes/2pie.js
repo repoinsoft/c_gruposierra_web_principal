@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   const base = getBasePath();
   const pieUrl = (base ? base : '') + '/includes/2pie.html';
-  const cssUrl = (base ? base : '') + '/includes/2pie.css?v=4.0';
+  const cssUrl = (base ? base : '') + '/includes/2pie.css?v=5.1';
 
   // Asegurar CSS del footer
   if (![...document.querySelectorAll('link[rel="stylesheet"]')].some(l => (l.href || '').includes('2pie.css'))) {

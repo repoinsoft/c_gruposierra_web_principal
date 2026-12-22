@@ -32,7 +32,7 @@ Options -Indexes
 
     # Resolver internamente URLs sin extensión al archivo .html real
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_FILENAME}\.html -f
+    RewriteCond %{REQUEST_FILENAME}.html -f
     RewriteRule ^(.*)$ $1.html [L]
 </IfModule>
 
