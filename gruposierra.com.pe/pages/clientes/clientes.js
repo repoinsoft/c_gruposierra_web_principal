@@ -1,9 +1,9 @@
 /* =========================================================
    Acceso de Clientes — Grupo Sierra
-   Conectado a https://api.insoft.com.pe/sierra/web/api_web.php
+   Conectado vía proxy seguro interno (/includes/api_sierra.php)
 ========================================================= */
 document.addEventListener('DOMContentLoaded', () => {
-  const API = 'https://api.insoft.com.pe/sierra/web/api_web.php';
+  const API = '/includes/api_sierra.php';
   const form = document.getElementById('login-form');
   const userEl = document.getElementById('cli-user');
   const passEl = document.getElementById('cli-pass');

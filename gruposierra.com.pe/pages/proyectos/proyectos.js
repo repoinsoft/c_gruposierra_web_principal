@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }).join(' ');
   }
 
-  const API_URL  = 'https://api.insoft.com.pe/sierra/web/api_web.php?action=projects';
+  const API_URL  = '/includes/api_sierra.php?action=projects';
   const isLocal  = window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost';
   const buildURL = (slug) =>
     isLocal

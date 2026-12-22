@@ -1,10 +1,10 @@
 /* =========================================================
    Intranet & CMS SuperAdmin — Grupo Sierra
-   Conectado directamente a https://api.insoft.com.pe/sierra/web/api_web.php
+   Conectado vía proxy seguro interno (/includes/api_sierra.php)
 ========================================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
-  const API = 'https://api.insoft.com.pe/sierra/web/api_web.php';
+  const API = '/includes/api_sierra.php';
 
   // 🛡️ Sanitización XSS
   function escapeHTML(str) {
@@ -625,7 +625,12 @@ document.addEventListener('DOMContentLoaded', () => {
       panorama: url,
       autoLoad: true,
       showZoomCtrl: true,
-      showFullscreenCtrl: true
+      showFullscreenCtrl: true,
+      strings: {
+        loadingLabel: 'Cargando vista 360°...',
+        fileAccessError: 'Vista panorámica temporalmente no disponible.',
+        noPanoramaError: 'No se pudo cargar la vista 360°.'
+      }
     });
   }
 

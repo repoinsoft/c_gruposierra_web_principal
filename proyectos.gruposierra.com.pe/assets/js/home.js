@@ -1,6 +1,6 @@
 /* ==================== Proyectos 360 + Plano — Grupo Sierra ==================== */
 (() => {
-  const API = "https://api.insoft.com.pe/sierra/web/api_web.php";
+  const API = "/includes/api_sierra.php";
 
   const $  = (s, el=document) => el.querySelector(s);
   const $$ = (s, el=document) => [...el.querySelectorAll(s)];
@@ -35,7 +35,7 @@
       slug: "edificiolatorrecentral",
       direccion: "AV. LA TORRE, JULIACA",
       descripcion: "Edificio multifamiliar de departamentos, locales comerciales y cocheras con acabados de primera calidad.",
-      foto: "https://api.insoft.com.pe/sierra/web/proyectos/edificiolatorrecentral/portada/portada_20260904_121819.webp",
+      foto: "/media/proyectos/edificiolatorrecentral/portada/portada_20260904_121819.webp",
       moneda: "DOLARES",
       tipo: "Edificio",
       desde: 18500,
@@ -53,7 +53,7 @@
       slug: "residencialvillaandina",
       direccion: "VILLA ANDINA",
       descripcion: "Hermoso proyecto residencial con amplias áreas verdes y todos los servicios básicos en una zona tranquila.",
-      foto: "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/portada/portada_20260904_121728.webp",
+      foto: "/media/proyectos/residencialvillaandina/portada/portada_20260904_121728.webp",
       moneda: "SOLES",
       tipo: "Desde",
       desde: 23200,
@@ -62,13 +62,13 @@
       salida: 0,
       saldo: 74,
       prioridad: 0,
-      plano: "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/plano/RESIDENCIAL_VILLA_ANDINA.png",
+      plano: "/media/proyectos/residencialvillaandina/plano/RESIDENCIAL_VILLA_ANDINA.png",
       img360: [
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/sesenta/1almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/sesenta/2almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/sesenta/3almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/sesenta/4almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialvillaandina/sesenta/5almacen360.jpg"
+        "/media/proyectos/residencialvillaandina/sesenta/1almacen360.jpg",
+        "/media/proyectos/residencialvillaandina/sesenta/2almacen360.jpg",
+        "/media/proyectos/residencialvillaandina/sesenta/3almacen360.jpg",
+        "/media/proyectos/residencialvillaandina/sesenta/4almacen360.jpg",
+        "/media/proyectos/residencialvillaandina/sesenta/5almacen360.jpg"
       ]
     },
     {
@@ -77,7 +77,7 @@
       slug: "urbanizacionmaravillasii",
       direccion: "MARAVILLAS",
       descripcion: "Segunda etapa del exitoso proyecto Maravillas. Lotes habilitados con pórtico de ingreso y seguridad permanente.",
-      foto: "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/portada/portada.webp",
+      foto: "/media/proyectos/urbanizacionmaravillasii/portada/portada.webp",
       moneda: "SOLES",
       tipo: "Desde",
       desde: 27500,
@@ -86,13 +86,13 @@
       salida: 0,
       saldo: 49,
       prioridad: 0,
-      plano: "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/plano/urbanizacion_maravillas_ii.png",
+      plano: "/media/proyectos/urbanizacionmaravillasii/plano/urbanizacion_maravillas_ii.png",
       img360: [
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/sesenta/1almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/sesenta/2almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/sesenta/3almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/sesenta/4almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillasii/sesenta/5almacen360.jpg"
+        "/media/proyectos/urbanizacionmaravillasii/sesenta/1almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillasii/sesenta/2almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillasii/sesenta/3almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillasii/sesenta/4almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillasii/sesenta/5almacen360.jpg"
       ]
     },
     {
@@ -101,7 +101,7 @@
       slug: "urbanizacionmaravillas",
       direccion: "URBANIZACION MARAVILLAS",
       descripcion: "Urbanización moderna con servicios completos, pistas y veredas. Excelente oportunidad de inversión.",
-      foto: "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/portada/portada_20260904_121706.webp",
+      foto: "/media/proyectos/urbanizacionmaravillas/portada/portada_20260904_121706.webp",
       moneda: "SOLES",
       tipo: "Desde",
       desde: 22000,
@@ -110,13 +110,13 @@
       salida: 0,
       saldo: 40,
       prioridad: 0,
-      plano: "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/plano/urbanizacion_maravillas.png",
+      plano: "/media/proyectos/urbanizacionmaravillas/plano/urbanizacion_maravillas.png",
       img360: [
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/sesenta/1almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/sesenta/2almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/sesenta/3almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/sesenta/4almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/urbanizacionmaravillas/sesenta/5almacen360.jpg"
+        "/media/proyectos/urbanizacionmaravillas/sesenta/1almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillas/sesenta/2almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillas/sesenta/3almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillas/sesenta/4almacen360.jpg",
+        "/media/proyectos/urbanizacionmaravillas/sesenta/5almacen360.jpg"
       ]
     },
     {
@@ -125,7 +125,7 @@
       slug: "residencialindependencia",
       direccion: "AV. INDEPENDENCIA",
       descripcion: "Ubicación privilegiada con vista a la cordillera. Lotes listos para construir el hogar de tus sueños.",
-      foto: "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/portada/portada.webp",
+      foto: "/media/proyectos/residencialindependencia/portada/portada.webp",
       moneda: "SOLES",
       tipo: "Desde",
       desde: 54000,
@@ -134,13 +134,13 @@
       salida: 0,
       saldo: 67,
       prioridad: 0,
-      plano: "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/plano/RESIDENCIAL_INDEPENDENCIA.png",
+      plano: "/media/proyectos/residencialindependencia/plano/RESIDENCIAL_INDEPENDENCIA.png",
       img360: [
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/sesenta/1almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/sesenta/2almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/sesenta/3almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/sesenta/4almacen360.jpg",
-        "https://api.insoft.com.pe/sierra/web/proyectos/residencialindependencia/sesenta/5almacen360.jpg"
+        "/media/proyectos/residencialindependencia/sesenta/1almacen360.jpg",
+        "/media/proyectos/residencialindependencia/sesenta/2almacen360.jpg",
+        "/media/proyectos/residencialindependencia/sesenta/3almacen360.jpg",
+        "/media/proyectos/residencialindependencia/sesenta/4almacen360.jpg",
+        "/media/proyectos/residencialindependencia/sesenta/5almacen360.jpg"
       ]
     }
   ];
@@ -240,14 +240,27 @@
     visor360.innerHTML = "";
     await ensurePannellum();
 
-    // Cache-buster para obligar al navegador a recibir la nueva cabecera CORS sin usar caché vieja
-    const panoUrl = url.includes("?") ? `${url}&cors=${Date.now()}` : `${url}?cors=${Date.now()}`;
+    const fallbackUrl = "./img/360/1almacen360.jpg";
+    const stringsEs = {
+      loadingLabel: "Cargando recorrido 360°...",
+      bylineLabel: "por %s",
+      noPanoramaError: "No se pudo cargar la vista 360°.",
+      fileAccessError: "Vista panorámica temporalmente no disponible.",
+      malformedURLError: "Formato de recorrido 360° no disponible.",
+      iFrameError: "Error cargando el visor 360°.",
+      genericWebGLError: "Tu navegador no es compatible con el visor 360°.",
+      textureSizeError: "La imagen panorámica excede la capacidad del dispositivo.",
+      unknownError: "Error inesperado al cargar el recorrido 360°."
+    };
 
-    try {
+    const launchViewer = (panoSrc, isFallback) => {
+      if (viewer360) {
+        try { viewer360.destroy(); } catch (_) {}
+      }
+      visor360.innerHTML = "";
       viewer360 = pannellum.viewer("visor360", {
         type: "equirectangular",
-        panorama: panoUrl,
-        crossOrigin: "anonymous",
+        panorama: panoSrc,
         autoLoad: true,
         showZoomCtrl: true,
         showFullscreenCtrl: true,
@@ -259,19 +272,24 @@
         minHfov: 40,
         maxHfov: 120,
         previewTitle: "Recorrido Virtual 360°",
-        previewAuthor: "GrupoSierra.pe"
+        previewAuthor: "GrupoSierra.pe",
+        strings: stringsEs
       });
-    } catch (err) {
-      console.warn("Error inicializando visor 360 con URL remota, intentando fallback local:", err);
-      try {
-        viewer360 = pannellum.viewer("visor360", {
-          type: "equirectangular",
-          panorama: "./img/360/1almacen360.jpg",
-          autoLoad: true,
-          showZoomCtrl: true,
-          showFullscreenCtrl: true,
-          hfov: 100
+      if (viewer360 && typeof viewer360.on === "function") {
+        viewer360.on("error", () => {
+          if (!isFallback && panoSrc !== fallbackUrl) {
+            launchViewer(fallbackUrl, true);
+          }
         });
+      }
+    };
+
+    try {
+      launchViewer(url || fallbackUrl, !url || url === fallbackUrl);
+    } catch (err) {
+      console.warn("Error inicializando visor 360, usando vista local.");
+      try {
+        launchViewer(fallbackUrl, true);
       } catch (e2) {
         console.error("Error definitivo en visor 360:", e2);
       }

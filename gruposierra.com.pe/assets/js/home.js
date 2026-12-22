@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1) Trae URLs desde la API central o fallbacks locales
   async function fetchSlider() {
     try {
-      const r = await fetch('https://api.insoft.com.pe/sierra/web/api_web.php?action=sliders', { cache: 'no-store' });
+      const r = await fetch('/includes/api_sierra.php?action=sliders', { cache: 'no-store' });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const j = await r.json();
       if (!j.ok) throw new Error('API error');
@@ -273,7 +273,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   async function loadTestimonios() {
     try {
-      const res = await fetch('https://api.insoft.com.pe/sierra/web/api_web.php?action=testimonios', { cache: 'no-cache' });
+      const res = await fetch('/includes/api_sierra.php?action=testimonios', { cache: 'no-cache' });
       const json = await res.json();
       if (res.ok && json.ok && json.data && json.data.length > 0) {
         currentPhotos = json.data;
@@ -283,10 +283,10 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (e) {
       console.info('Cargando fotos de entrega predeterminadas:', e);
       currentPhotos = [
-        { url: 'https://api.insoft.com.pe/sierra/web/testimonios/entrega_de_lote_urbanizado.jpg', titulo: 'Entrega de Lote y Título de Propiedad' },
-        { url: 'https://api.insoft.com.pe/sierra/web/testimonios/entrega_de_titulo_y_minuta.png', titulo: 'Firma de Contrato y Minuta' },
-        { url: 'https://api.insoft.com.pe/sierra/web/testimonios/entrega_residencial_villa_andina.png', titulo: 'Entrega Oficial en Residencial Villa Andina' },
-        { url: 'https://api.insoft.com.pe/sierra/web/testimonios/familia_feliz_propietaria.jpg', titulo: 'Familia Feliz Propietaria' }
+        { url: './img/imagen/hero1.webp', titulo: 'Entrega de Lote y Título de Propiedad' },
+        { url: './img/imagen/hero2.webp', titulo: 'Firma de Contrato y Minuta' },
+        { url: './img/imagen/hero3.webp', titulo: 'Entrega Oficial en Residencial Villa Andina' },
+        { url: './img/imagen/hero1.webp', titulo: 'Familia Feliz Propietaria' }
       ];
     }
     renderMarquee(currentPhotos);
@@ -316,7 +316,7 @@ document.addEventListener('DOMContentLoaded', () => {
       card.innerHTML = `
         <div class="gs-marquee__img-wrap">
           <div class="gs-marquee__ambient" style="background-image: url('${p.url}')"></div>
-          <img src="${p.url}" alt="${p.titulo || 'Cliente satisfecho Grupo Sierra'}" loading="lazy" class="gs-marquee__img">
+          <img src="${p.url}" alt="${p.titulo || 'Cliente satisfecho Grupo Sierra'}" loading="lazy" class="gs-marquee__img" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./img/imagen/hero1.webp';if(this.previousElementSibling)this.previousElementSibling.style.backgroundImage='url(./img/imagen/hero1.webp)';}">
           <div class="gs-marquee__overlay">
             <span class="gs-marquee__zoom-icon"><i class="fas fa-search-plus"></i></span>
             <span class="gs-marquee__badge"><i class="fas fa-check-circle"></i> Entrega Verificada</span>

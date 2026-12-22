@@ -16,6 +16,9 @@ Options -Indexes
     # Redirigir /index.html a la raíz /
     RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /.*index\.html\ HTTP/ [NC]
     RewriteRule ^(.*)index\.html$ /$1 [R=301,L]
+
+    # Servir multimedia remota bajo dominio propio (/media/...)
+    RewriteRule ^media/(.*)$ includes/media.php?p=$1 [QSA,L]
 </IfModule>
 
 <IfModule mod_deflate.c>

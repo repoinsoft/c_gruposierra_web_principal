@@ -1,9 +1,9 @@
 /* =========================================================
    🎟️ Eventos — Carga, conteo y modal de inscripción
-   (Usa https://api.insoft.com.pe/sierra/web/api_web.php)
+   (Conectado vía proxy interno /includes/api_sierra.php)
 ========================================================= */
 (() => {
-  const API = "https://api.insoft.com.pe/sierra/web/api_web.php";
+  const API = "/includes/api_sierra.php";
 
   const grid = document.getElementById("eventos-grid");
   const empty = document.getElementById("eventos-empty");
@@ -156,10 +156,9 @@
       }
 
       info.textContent = "Registrando inscripción...";
-      const res = await fetch(`https://api.insoft.com.pe/sierra/b_sierra_eventos.php`, {
+      const res = await fetch(`${API}?action=inscribir`, {
         method: "POST",
-        body: fd,
-        headers: { "X-API-SECRET": "sierra_insoft_key_access" }
+        body: fd
       });
       const json = await res.json();
       if (!json.ok) {
